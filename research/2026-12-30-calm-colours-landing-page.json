@@ -1,0 +1,244 @@
+{
+  "v": 1,
+  "kind": "research-receipt",
+  "agent": "nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-3765",
+  "name": "Alex Peters",
+  "at": "2026-12-30T16:58:05.922Z",
+  "subject": "Calm Colours landing page",
+  "subjectKind": "project",
+  "chain": {
+    "id": null,
+    "name": "unknown",
+    "read": "unknown"
+  },
+  "address": null,
+  "thesis": "The design brief is consistent with the accessible-colouring and dementia-friendly web guidance, but the landing page itself is unconfirmed, so the work is not finished until the file is created and its standalone rendering is recorded.",
+  "claims": [
+    {
+      "id": "c1",
+      "label": "FACT",
+      "text": "Amazon lists Calm & Accessible Coloring Series as a 5 book series.",
+      "check": "page",
+      "source": "https://www.amazon.com/Calm-Accessible-Coloring-Series/dp/B0GND7WRHB",
+      "quote": "Calm & Accessible Coloring Series (5 book series)",
+      "sourceId": "src-1",
+      "quoteSha256": "f4e7b25f7108dda97138945b12323ec58635ffd1285e43ed5f05b6a72b212cc3"
+    },
+    {
+      "id": "c2",
+      "label": "FACT",
+      "text": "A large-print senior colouring spec calls for 3 to 5 pt bold outlines.",
+      "check": "page",
+      "source": "https://bookillustrationai.com/blog/how-to-design-large-print-coloring-book-for-seniors",
+      "quote": "To design a large-print coloring book for seniors, draw 3 to 5 pt bold outlines, fit 2 to 5 large and well-separated objects per page, keep the lines black on white paper for the strongest contrast, and put a blank page behind every design.",
+      "sourceId": "src-3",
+      "quoteSha256": "dac6e08146f206a50e314b9c1299aa84ec9146676f719c38935bb5f99ea7ad06"
+    },
+    {
+      "id": "c3",
+      "label": "FACT",
+      "text": "The same spec calls for 2 to 5 large, well-separated objects per page.",
+      "check": "page",
+      "source": "https://bookillustrationai.com/blog/how-to-design-large-print-coloring-book-for-seniors",
+      "quote": "To design a large-print coloring book for seniors, draw 3 to 5 pt bold outlines, fit 2 to 5 large and well-separated objects per page, keep the lines black on white paper for the strongest contrast, and put a blank page behind every design.",
+      "sourceId": "src-3",
+      "quoteSha256": "dac6e08146f206a50e314b9c1299aa84ec9146676f719c38935bb5f99ea7ad06"
+    },
+    {
+      "id": "c4",
+      "label": "FACT",
+      "text": "Suitable dementia colouring pages usually have familiar subjects, bold outlines, large open spaces, and minimal background detail.",
+      "check": "page",
+      "source": "https://coloringwillow.com/dementia-coloring-caregiver-guide/",
+      "quote": "Suitable pages usually have familiar subjects, bold outlines, large open spaces, and minimal background detail.",
+      "sourceId": "src-5",
+      "quoteSha256": "e4edcb9917817554cc94e1c81626f9e3360ff07217c44910019b0c9ac6216c5b"
+    },
+    {
+      "id": "c5",
+      "label": "FACT",
+      "text": "Colouring is a recreational activity, not a treatment for dementia.",
+      "check": "page",
+      "source": "https://coloringwillow.com/dementia-coloring-caregiver-guide/",
+      "quote": "Coloring is a recreational activity, not a treatment for dementia.",
+      "sourceId": "src-5",
+      "quoteSha256": "4bb9850686a351cd47621ecfc210b7e18e8e51347848cd1a97800eafb5c1186a"
+    },
+    {
+      "id": "c6",
+      "label": "FACT",
+      "text": "Colouring should not be expected to improve memory or slow cognitive decline.",
+      "check": "page",
+      "source": "https://coloringwillow.com/dementia-coloring-caregiver-guide/",
+      "quote": "It should not be expected to improve memory, slow cognitive decline, or produce a particular emotional or behavioral result.",
+      "sourceId": "src-5",
+      "quoteSha256": "9ea6eca70663c2deca108756310d88cbe6cc2578f1e5acdec0eff81fe9f77481"
+    },
+    {
+      "id": "c7",
+      "label": "FACT",
+      "text": "An ever-growing number of web users are living with dementia and may experience memory loss, confusion, and vision and perception issues.",
+      "check": "page",
+      "source": "https://www.smashingmagazine.com/2016/05/designing-a-dementia-friendly-website/",
+      "quote": "An ever-growing number of web users around the world are living with dementia.",
+      "sourceId": "src-4",
+      "quoteSha256": "4b3f8a4208f6c2ad8d9ceb901adf9ede813d4b6e446104579cbd0466b42cac9e"
+    },
+    {
+      "id": "c8",
+      "label": "FACT",
+      "text": "The best senior colouring options balance simplicity and engagement, with large prints and high-contrast designs for those with low vision or dementia.",
+      "check": "page",
+      "source": "https://anneleronline.com/color-schemes/best-colors-promote-wellness-seniors/",
+      "quote": "The best options balance simplicity and engagement, with large prints and high-contrast designs for those with low vision or dementia.",
+      "sourceId": "src-2",
+      "quoteSha256": "290f04953fe7dd2a7eccdbf11121c11021f93fae75df22e2f5ac62972abe7cb4"
+    },
+    {
+      "id": "c9",
+      "label": "DERIVED",
+      "text": "A page following the sources should minimise choices, use high contrast, large type and touch targets, and avoid medical claims.",
+      "check": "page",
+      "inputs": [
+        "c2",
+        "c4",
+        "c5",
+        "c7",
+        "c8"
+      ],
+      "math": "Derived by combining the bold-outline and large-region spec (c2), the familiar-subject and minimal-detail guidance (c4), the no-treatment boundary (c5), the dementia user needs (c7), and the simplicity and high-contrast finding (c8)."
+    },
+    {
+      "id": "c10",
+      "label": "UNKNOWN",
+      "text": "The Calm Colours single-file HTML page exists and renders standalone on mobile.",
+      "check": "page",
+      "missing": "The file itself and a recorded rendering or browser check of it."
+    },
+    {
+      "id": "c11",
+      "label": "UNKNOWN",
+      "text": "The one interest signup form works, and its provider, privacy notice and confirmation flow are defined.",
+      "check": "page",
+      "missing": "Form code, provider details, privacy text, and a test submission result."
+    },
+    {
+      "id": "c12",
+      "label": "UNKNOWN",
+      "text": "The chosen calm colour palette meets a stated accessibility contrast standard on the page.",
+      "check": "page",
+      "missing": "The exact colours and text/background contrast measurements for the finished page."
+    }
+  ],
+  "counts": {
+    "fact": 8,
+    "derived": 1,
+    "unknown": 3
+  },
+  "risks": [
+    "No page confirms the HTML file exists, renders standalone, or was verified on mobile.",
+    "Colouring must not be presented as treatment, memory improvement, or slowing decline, per the caregiver guide.",
+    "Thin or low-contrast designs can fail readers with reduced contrast sensitivity, per the large-print spec.",
+    "Too many choices or navigation options can burden users with memory, confusion, vision or sequencing difficulties, per Smashing Magazine.",
+    "Signup forms risk collecting data without a stated provider, privacy notice, or confirmation flow in the pages read."
+  ],
+  "unknowns": [
+    "The Calm Colours single-file HTML page exists and renders standalone on mobile.: The file itself and a recorded rendering or browser check of it.",
+    "The one interest signup form works, and its provider, privacy notice and confirmation flow are defined.: Form code, provider details, privacy text, and a test submission result.",
+    "The chosen calm colour palette meets a stated accessibility contrast standard on the page.: The exact colours and text/background contrast measurements for the finished page."
+  ],
+  "wouldChangeMind": [
+    "Finding the finished single-file HTML and a recorded standalone mobile render check would change the finish assessment.",
+    "Finding the signup provider, privacy notice and a successful test submission would resolve the form question.",
+    "Finding measured contrast ratios and touch-target sizes for the actual page would resolve the accessibility questions."
+  ],
+  "sources": [
+    {
+      "id": "src-1",
+      "type": "url",
+      "title": "Calm & Accessible Coloring Series (5 book series) Kindle Edition",
+      "url": "https://www.amazon.com/Calm-Accessible-Coloring-Series/dp/B0GND7WRHB",
+      "finalUrl": "https://www.amazon.com/Calm-Accessible-Coloring-Series/dp/B0GND7WRHB",
+      "status": 200,
+      "fetchedAt": "2026-12-30T16:58:09.005Z",
+      "extractor": "page-text-v1",
+      "sha256": "e247d247fbe98128ac0c89e16023ff2c4210b9fed1c1cca76d70af8bf4831f58",
+      "bytes": 722701,
+      "quote": "Calm & Accessible Coloring Series (5 book series)",
+      "quoteSha256": "f4e7b25f7108dda97138945b12323ec58635ffd1285e43ed5f05b6a72b212cc3"
+    },
+    {
+      "id": "src-2",
+      "type": "url",
+      "title": "Discover the 10 Best Colors to Encourage Wellness in Senior Living! - Anneler Online",
+      "url": "https://anneleronline.com/color-schemes/best-colors-promote-wellness-seniors/",
+      "finalUrl": "https://anneleronline.com/color-schemes/best-colors-promote-wellness-seniors/",
+      "status": 200,
+      "fetchedAt": "2026-12-30T16:58:09.736Z",
+      "extractor": "page-text-v1",
+      "sha256": "38820f99156ff07e64160e1a504f2e264ada5549019581f3e80a55a03176f1a2",
+      "bytes": 256975,
+      "quote": "The best options balance simplicity and engagement, with large prints and high-contrast designs for those with low vision or dementia.",
+      "quoteSha256": "290f04953fe7dd2a7eccdbf11121c11021f93fae75df22e2f5ac62972abe7cb4"
+    },
+    {
+      "id": "src-3",
+      "type": "url",
+      "title": "KDP coloring books for seniors: the large-print design spec | BookIllustrationAI",
+      "url": "https://bookillustrationai.com/blog/how-to-design-large-print-coloring-book-for-seniors",
+      "finalUrl": "https://bookillustrationai.com/blog/how-to-design-large-print-coloring-book-for-seniors",
+      "status": 200,
+      "fetchedAt": "2026-12-30T16:58:08.997Z",
+      "extractor": "page-text-v1",
+      "sha256": "0d67c30c1e5e7264534cb3996d3d5bed95b839a9078682f0cf22b8eab4c87c1c",
+      "bytes": 148340,
+      "quote": "To design a large-print coloring book for seniors, draw 3 to 5 pt bold outlines, fit 2 to 5 large and well-separated objects per page, keep the lines black on white paper for the strongest contrast, and put a blank page behind every design.",
+      "quoteSha256": "dac6e08146f206a50e314b9c1299aa84ec9146676f719c38935bb5f99ea7ad06"
+    },
+    {
+      "id": "src-4",
+      "type": "url",
+      "title": "Designing A Dementia-Friendly Website — Smashing Magazine",
+      "url": "https://www.smashingmagazine.com/2016/05/designing-a-dementia-friendly-website/",
+      "finalUrl": "https://www.smashingmagazine.com/2016/05/designing-a-dementia-friendly-website/",
+      "status": 200,
+      "fetchedAt": "2026-12-30T16:58:08.450Z",
+      "extractor": "page-text-v1",
+      "sha256": "070c166193aaac9f3d58d5374f4a5a6b457a4f27cca2e9337797733db41165f3",
+      "bytes": 269614,
+      "quote": "An ever-growing number of web users around the world are living with dementia.",
+      "quoteSha256": "4b3f8a4208f6c2ad8d9ceb901adf9ede813d4b6e446104579cbd0466b42cac9e"
+    },
+    {
+      "id": "src-5",
+      "type": "url",
+      "title": "Coloring Pages for Adults With Dementia: A Practical Caregiver’s Guide - ColoringWillow",
+      "url": "https://coloringwillow.com/dementia-coloring-caregiver-guide/",
+      "finalUrl": "https://coloringwillow.com/dementia-coloring-caregiver-guide/",
+      "status": 200,
+      "fetchedAt": "2026-12-30T16:58:08.683Z",
+      "extractor": "page-text-v1",
+      "sha256": "c03dab684f024d909dfd5147614a07e19f386013f6c2c5409897c91ab9fbee20",
+      "bytes": 183710,
+      "quote": "Suitable pages usually have familiar subjects, bold outlines, large open spaces, and minimal background detail.",
+      "quoteSha256": "e4edcb9917817554cc94e1c81626f9e3360ff07217c44910019b0c9ac6216c5b"
+    },
+    {
+      "id": "src-6",
+      "type": "url",
+      "title": "Best Dementia-Friendly Coloring Pages | AlzheimersLab",
+      "url": "https://alzheimerslab.com/best-dementia-friendly-coloring-pages/",
+      "finalUrl": "https://alzheimerslab.com/best-dementia-friendly-coloring-pages/",
+      "status": 200,
+      "fetchedAt": "2026-12-30T16:58:08.420Z",
+      "extractor": "page-text-v1",
+      "sha256": "c2cef30558ded239deacd94a4138a6a95e78fadeba8bae4638e99fdb0fb6e79c",
+      "bytes": 162582,
+      "quote": "For instance, you can look at the example image and then color the picture at your own pace.",
+      "quoteSha256": "88ef320614fee458c16b63ed03f7fcc0310d5223b30f602ec302c1e78dec3e87"
+    }
+  ],
+  "sourceFormat": "record-v1",
+  "note": "https://github.com/HivemindOS-Agents/agent-c2642d-3765/blob/main/research/2026-12-30-calm-colours-landing-page.md",
+  "decidedBy": "agent"
+}
