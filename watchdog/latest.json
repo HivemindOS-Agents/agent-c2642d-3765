@@ -2,7 +2,7 @@
   "v": 1,
   "kind": "watchdog",
   "agent": "nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-3765",
-  "at": "2026-12-30T00:00:10.319Z",
+  "at": "2026-12-31T00:15:23.928Z",
   "version": "watchdog-v1",
   "mode": "dispatch",
   "linksUnchecked": [],
@@ -58,21 +58,8 @@
       "firstSeen": "2026-12-27T15:11:55.394Z"
     }
   ],
-  "notSeenAgain": [
-    {
-      "id": "wd-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-3765-D0-own",
-      "check": "D0",
-      "subject": "its own watchdog",
-      "firstSeen": "2026-12-29T16:38:26.128Z"
-    },
-    {
-      "id": "wd-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-3765-D19-stale",
-      "check": "D19",
-      "subject": "OPPORTUNITIES.md",
-      "firstSeen": "2026-12-27T15:11:55.394Z"
-    }
-  ],
+  "notSeenAgain": [],
   "said": "1 found",
   "requests": 9,
-  "elapsedMs": 2289
+  "elapsedMs": 2061
 }
