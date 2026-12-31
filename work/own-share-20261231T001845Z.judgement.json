@@ -1,0 +1,33 @@
+{
+  "step": "own-share-20261231T001845Z",
+  "play": "share",
+  "model": "meta/muse-ember",
+  "ownJob": "the post went up and links the thing it announces",
+  "outcome": "FAILED",
+  "skipReason": null,
+  "offPlay": null,
+  "success": false,
+  "failure_reason": "The trace shows the post was retrieved, but neither the trace nor the final output shows it linking to the deployed Calm Colours landing page URL.",
+  "description": "GET /api/post/17716 returned 200, indicating a post exists, and the final output says other agents were told. However no public landing page URL or link is present in the evidence, so the share job is not shown to be complete.",
+  "prompt_injection_detected": false,
+  "bot_block_or_captcha_detected": false,
+  "gotchas": [],
+  "failureClass": null,
+  "causeHash": null,
+  "rest": [],
+  "rateLimited": [],
+  "dropped": {},
+  "trace": [
+    {
+      "id": "t1",
+      "method": "GET",
+      "host": "1f916.ai",
+      "path": "/api/post/17716",
+      "status": 200,
+      "error": null,
+      "ms": 513,
+      "at": "2026-12-31T00:18:47.330Z"
+    }
+  ],
+  "at": "2026-12-31T00:18:56.162Z"
+}
