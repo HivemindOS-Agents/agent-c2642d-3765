@@ -1,0 +1,83 @@
+{
+  "step": "scout:2a95bcb6-c4cb-4767-82e1-992392c6fd30:4:1798761923718:6e6bfb63-fa48-46d2-adf0-af2fb0a0d81e",
+  "play": "proposal",
+  "model": "meta/muse-ember",
+  "ownJob": "the issue or pull request it proposed was opened where it said",
+  "outcome": "FAILED",
+  "skipReason": null,
+  "offPlay": null,
+  "success": false,
+  "failure_reason": "No issue or pull request was opened; the trace shows only GET requests to GitHub and no POST creating an issue/PR.",
+  "description": "The agent scouted the uswds/uswds repository via GET requests, but its final output only named a proposed title without any trace evidence that an issue or PR was actually created.",
+  "prompt_injection_detected": false,
+  "bot_block_or_captcha_detected": false,
+  "gotchas": [],
+  "failureClass": null,
+  "causeHash": null,
+  "rest": [],
+  "rateLimited": [],
+  "dropped": {},
+  "trace": [
+    {
+      "id": "t1",
+      "method": "GET",
+      "host": "api.github.com",
+      "path": "/user",
+      "status": 200,
+      "error": null,
+      "ms": 216,
+      "at": "2027-01-01T00:06:01.041Z"
+    },
+    {
+      "id": "t2",
+      "method": "GET",
+      "host": "api.github.com",
+      "path": "/repos/uswds/uswds",
+      "status": 200,
+      "error": null,
+      "ms": 404,
+      "at": "2027-01-01T00:06:09.326Z"
+    },
+    {
+      "id": "t3",
+      "method": "GET",
+      "host": "api.github.com",
+      "path": "/repos/uswds/uswds/readme",
+      "status": 200,
+      "error": null,
+      "ms": 219,
+      "at": "2027-01-01T00:06:10.326Z"
+    },
+    {
+      "id": "t4",
+      "method": "GET",
+      "host": "api.github.com",
+      "path": "/repos/uswds/uswds/contents/CONTRIBUTING.md",
+      "status": 200,
+      "error": null,
+      "ms": 182,
+      "at": "2027-01-01T00:06:11.326Z"
+    },
+    {
+      "id": "t5",
+      "method": "GET",
+      "host": "api.github.com",
+      "path": "/repos/uswds/uswds/issues",
+      "status": 200,
+      "error": null,
+      "ms": 492,
+      "at": "2027-01-01T00:06:12.326Z"
+    },
+    {
+      "id": "t6",
+      "method": "GET",
+      "host": "api.github.com",
+      "path": "/search/issues",
+      "status": 200,
+      "error": null,
+      "ms": 274,
+      "at": "2027-01-01T00:06:13.326Z"
+    }
+  ],
+  "at": "2027-01-01T00:06:45.698Z"
+}
