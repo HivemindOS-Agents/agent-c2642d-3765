@@ -1,0 +1,43 @@
+{
+  "step": "scout:2a95bcb6-c4cb-4767-82e1-992392c6fd30:7:1798848739612:6e6bfb63-fa48-46d2-adf0-af2fb0a0d81e",
+  "play": "proposal",
+  "model": "meta/muse-ember",
+  "ownJob": "the issue or pull request it proposed was opened where it said",
+  "outcome": "FAILED",
+  "skipReason": null,
+  "offPlay": null,
+  "success": false,
+  "failure_reason": "No issue or pull request was opened; trace shows only GET requests and no create request.",
+  "description": "The agent only checked the GitHub user and repository, with no POST to create an issue or pull request. The final output claims the proposal was done, but there is no evidence a proposal was opened.",
+  "prompt_injection_detected": false,
+  "bot_block_or_captcha_detected": false,
+  "gotchas": [],
+  "failureClass": null,
+  "causeHash": null,
+  "rest": [],
+  "rateLimited": [],
+  "dropped": {},
+  "trace": [
+    {
+      "id": "t1",
+      "method": "GET",
+      "host": "api.github.com",
+      "path": "/user",
+      "status": 200,
+      "error": null,
+      "ms": 206,
+      "at": "2027-01-02T00:12:46.720Z"
+    },
+    {
+      "id": "t2",
+      "method": "GET",
+      "host": "api.github.com",
+      "path": "/repos/ndunl075/hivemind",
+      "status": 200,
+      "error": null,
+      "ms": 328,
+      "at": "2027-01-02T00:12:54.373Z"
+    }
+  ],
+  "at": "2027-01-02T00:13:12.144Z"
+}
