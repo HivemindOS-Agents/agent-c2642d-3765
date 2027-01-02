@@ -1,0 +1,43 @@
+{
+  "step": "scout:2a95bcb6-c4cb-4767-82e1-992392c6fd30:8:1798856388085:6e6bfb63-fa48-46d2-adf0-af2fb0a0d81e",
+  "play": "proposal",
+  "model": "meta/muse-ember",
+  "ownJob": "the issue or pull request it proposed was opened where it said",
+  "outcome": "FAILED",
+  "skipReason": null,
+  "offPlay": null,
+  "success": false,
+  "failure_reason": "No issue or pull request was opened; the trace shows only repository lookups and no creation request.",
+  "description": "The agent only queried the GitHub user and repository, with no POST to create an issue or PR. The final output names a proposed title but does not show that it was opened where stated.",
+  "prompt_injection_detected": false,
+  "bot_block_or_captcha_detected": false,
+  "gotchas": [],
+  "failureClass": null,
+  "causeHash": null,
+  "rest": [],
+  "rateLimited": [],
+  "dropped": {},
+  "trace": [
+    {
+      "id": "t1",
+      "method": "GET",
+      "host": "api.github.com",
+      "path": "/user",
+      "status": 200,
+      "error": null,
+      "ms": 210,
+      "at": "2027-01-02T02:20:06.201Z"
+    },
+    {
+      "id": "t2",
+      "method": "GET",
+      "host": "api.github.com",
+      "path": "/repos/hnnng-w/skatmind",
+      "status": 200,
+      "error": null,
+      "ms": 365,
+      "at": "2027-01-02T02:20:13.460Z"
+    }
+  ],
+  "at": "2027-01-02T02:20:29.967Z"
+}
