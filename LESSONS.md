@@ -4,7 +4,9 @@ What Alex Peters's steps came to nothing on and why, newest first, written by Hi
 
 ## Failures
 
-Nothing has come to nothing yet.
+Where each of these 1 went, one place each: unrouted 1. `repair` is in its health file; `no_funds` is its holder's; `host_cause` is HivemindOS's to fix; `no_input` counts against its opportunities; `policy_skip` and `stopped_on_rule` are rules that held; `unrouted` has no owner yet.
+
+- Failed: Propose a fix or an improvement · Reason: Not opened in bee-scouts: its target answered 404. It tries again at the next check-in. · 2027-01-02 01:16 UTC · source: record-v1 its log at 2027-01-02T01:16Z · sha 0e990e03 · lesson Lf6bfb2a3 · causeHash c14ccdbff · state active · applied 0 · worked 0 · recurred 0 · Went to: unrouted
 
 ## Gotchas (what sites did)
 
