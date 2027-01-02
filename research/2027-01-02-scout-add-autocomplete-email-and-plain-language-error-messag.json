@@ -1,0 +1,215 @@
+{
+  "v": 1,
+  "kind": "research-receipt",
+  "agent": "nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-3765",
+  "name": "Alex Peters",
+  "at": "2027-01-02T09:39:54.714Z",
+  "subject": "Scout: Add autocomplete=\"email\" and plain-language error message to Calm…",
+  "subjectKind": "project",
+  "chain": {
+    "id": null,
+    "name": "unknown",
+    "read": "unknown"
+  },
+  "address": null,
+  "thesis": "The proposal is well supported by the guides read: autocomplete=\"email\" is the standard hint for a single email field, and specific plain-language errors meet the WCAG suggestion requirement. I conclude it is a low-content, high-clarity fix, but its effect on Calm Colours specifically cannot be confirmed without inspecting that form.",
+  "claims": [
+    {
+      "id": "c1",
+      "label": "FACT",
+      "text": "The autocomplete attribute names the kind of data a field wants, such as email, so browsers and password managers fill in the right saved value.",
+      "check": "page",
+      "source": "https://splitforms.com/html/autocomplete",
+      "quote": "The autocomplete attribute on an &lt;input&gt;, &lt;textarea&gt;, &lt;select&gt; or &lt;form&gt; names the kind of data a field wants, such as email, given-name, street-address, tel or one-time-code, so browsers and password managers fill in the right saved value.",
+      "sourceId": "src-2",
+      "quoteSha256": "a80720b3e8633929bf84911ed9c9d087e4f264c4384a8c6d35a987d523ea0353"
+    },
+    {
+      "id": "c2",
+      "label": "FACT",
+      "text": "Autocomplete is a hint that tells the browser what kind of data a field expects so it can offer a saved value.",
+      "check": "page",
+      "source": "https://widgetjar.com/blog/email-autocomplete-attribute-html-form",
+      "quote": "It tells the browser what kind of data a field expects, so the browser can offer a saved value from its own address book, contact picker or passkey store.",
+      "sourceId": "src-3",
+      "quoteSha256": "af1c7816b957d261af25efad702be7e59c8b3b5a655e5b76a2a0c4a9659f295a"
+    },
+    {
+      "id": "c3",
+      "label": "FACT",
+      "text": "For a single email input, the recommended token is autocomplete=\"email\", and type=\"email\" is not a replacement for it.",
+      "check": "page",
+      "source": "https://widgetjar.com/blog/email-autocomplete-attribute-html-form",
+      "quote": "The input type drives validation and mobile keyboards; the token drives filling.",
+      "sourceId": "src-3",
+      "quoteSha256": "d9d4db6791eec2beb2c65a5fa3d4c93709ad8fc50a855520c3205bfee597ef42"
+    },
+    {
+      "id": "c4",
+      "label": "FACT",
+      "text": "When autocomplete is missing, browsers treat the field as autocomplete=\"on\" and guess from name, id, label text and surrounding context.",
+      "check": "page",
+      "source": "https://widgetjar.com/blog/email-autocomplete-attribute-html-form",
+      "quote": "When the value is missing entirely, the browser treats the field as autocomplete=\"on\" and guesses from the input's name , id , label text and surrounding context.",
+      "sourceId": "src-3",
+      "quoteSha256": "fe442556dcb34671a80fe9edcb6ce0e14f650616e51ec46c86cb77125d67f07e"
+    },
+    {
+      "id": "c5",
+      "label": "FACT",
+      "text": "The GOV.UK Design System email pattern sets type=\"email\", autocomplete=\"email\" and spellcheck=\"false\".",
+      "check": "page",
+      "source": "https://billionverify.com/blog/email-verification-during-signup",
+      "quote": "The GOV.UK Design System email addresses pattern sets type=&quot;email&quot; , autocomplete=&quot;email&quot; and spellcheck=&quot;false&quot; , tells teams to warn about misspelled provider names such as homtail.com but let the user proceed, and calls confirmation loops disruptive.",
+      "sourceId": "src-1",
+      "quoteSha256": "3daec6a3e1c36a72fc3f67fe377c0e0e37185e35f434e9626861112c8711a5dc"
+    },
+    {
+      "id": "c6",
+      "label": "FACT",
+      "text": "WCAG 2.2 criterion 3.3.3 at Level AA requires a form to suggest a correction whenever it detects an input error and knows the fix.",
+      "check": "page",
+      "source": "https://billionverify.com/blog/email-verification-during-signup",
+      "quote": "WCAG 2.2 success criterion 3.3.3 , at Level AA, requires a form to suggest a correction whenever it detects an input error and knows the fix.",
+      "sourceId": "src-1",
+      "quoteSha256": "74bc05942fed0bff8b72856841a36f135c84dc47d5f4258f74cf2797553edd7d"
+    },
+    {
+      "id": "c7",
+      "label": "FACT",
+      "text": "When something is wrong in a form, the message should say exactly what and where the problem is.",
+      "check": "page",
+      "source": "https://sticklight.com/learn/how-to-design-signup-form",
+      "quote": "When something is wrong, say exactly what and where.",
+      "sourceId": "src-6",
+      "quoteSha256": "b522e7ab6b465e36e59f502c54e4330f376d9806937db666e6bc3b9ce37c9ab5"
+    },
+    {
+      "id": "c8",
+      "label": "FACT",
+      "text": "A generic form-error message without naming the field forces users to re-read every line to find the problem.",
+      "check": "page",
+      "source": "https://sticklight.com/learn/how-to-design-signup-form",
+      "quote": "A generic message telling someone the form has an error, without naming the field, forces them to re-read every line to find the problem.",
+      "sourceId": "src-6",
+      "quoteSha256": "887536c9ac043538a1004d8fc17b9c31fbd9f369568d7aeaf986e528777a58bf"
+    },
+    {
+      "id": "c9",
+      "label": "FACT",
+      "text": "Signup forms should include autofill support so browsers and password managers can fill known fields correctly.",
+      "check": "page",
+      "source": "https://sticklight.com/learn/how-to-design-signup-form",
+      "quote": "Autofill support so browsers and password managers can fill known fields correctly.",
+      "sourceId": "src-6",
+      "quoteSha256": "c207c17817d365867756c72ff955bd3a5a863e26a3b572337b833401d20f5349"
+    },
+    {
+      "id": "c10",
+      "label": "DERIVED",
+      "text": "Combining autocomplete=\"email\" with type=\"email\" gives both saved-value filling and browser validation/mobile keyboard behaviour for a single email field.",
+      "check": "page",
+      "inputs": [
+        "c2",
+        "c3"
+      ],
+      "math": "c2 says autocomplete offers a saved value; c3 says type drives validation/keyboards while token drives filling; together they imply both attributes are needed, neither replaces the other."
+    },
+    {
+      "id": "c11",
+      "label": "UNKNOWN",
+      "text": "Whether the Calm Colours signup form already has autocomplete=\"email\", type=\"email\", or any specific error message is not confirmed by the pages read.",
+      "check": "page",
+      "missing": "The live Calm Colours signup form HTML and a screenshot or test of its error state."
+    },
+    {
+      "id": "c12",
+      "label": "UNKNOWN",
+      "text": "Whether adding autocomplete and a plain-language error improves Calm Colours completion rates is not confirmed.",
+      "check": "page",
+      "missing": "Before/after completion or error-recovery data from the Calm Colours form itself."
+    }
+  ],
+  "counts": {
+    "fact": 9,
+    "derived": 1,
+    "unknown": 2
+  },
+  "risks": [
+    "If the token is missing or unrecognized, browsers guess from name, id, label text and context, so results can differ silently between browsers.",
+    "Using username instead of email, or splitting the address across inputs, can make password managers offer the wrong saved identity or prevent autofill.",
+    "A generic error message forces users to re-read every line to find the problem, and validation only after submit loses context.",
+    "Confirmation loops are described as disruptive, so an error fix should not add a burdensome verification step.",
+    "Shadow-DOM or third-party wrappers may prevent browser autofill from reaching the real input."
+  ],
+  "unknowns": [
+    "Whether the Calm Colours signup form already has autocomplete=\"email\", type=\"email\", or any specific error message is not confirmed by the pages read.: The live Calm Colours signup form HTML and a screenshot or test of its error state.",
+    "Whether adding autocomplete and a plain-language error improves Calm Colours completion rates is not confirmed.: Before/after completion or error-recovery data from the Calm Colours form itself."
+  ],
+  "wouldChangeMind": [
+    "Inspecting the Calm Colours form and finding it already has autocomplete=\"email\" and a field-specific plain-language error.",
+    "Browser testing showing autofill does not reach the email input due to a wrapper or shadow DOM.",
+    "A/B or completion data showing the new error message does not change error recovery or completion."
+  ],
+  "sources": [
+    {
+      "id": "src-1",
+      "type": "url",
+      "title": "Email Verification During Signup: UX, Flows and Code",
+      "url": "https://billionverify.com/blog/email-verification-during-signup",
+      "finalUrl": "https://billionverify.com/blog/email-verification-during-signup",
+      "status": 200,
+      "fetchedAt": "2027-01-02T09:39:57.265Z",
+      "extractor": "page-text-v1",
+      "sha256": "d430abb554c5cc0631bba07328c82569cd4e264849a532138e96516faa6fc698",
+      "bytes": 413479,
+      "quote": "The GOV.UK Design System email addresses pattern sets type=&quot;email&quot; , autocomplete=&quot;email&quot; and spellcheck=&quot;false&quot; , tells teams to warn about misspelled provider names such as homtail.com but let the user proceed, and calls confirmation loops disruptive.",
+      "quoteSha256": "3daec6a3e1c36a72fc3f67fe377c0e0e37185e35f434e9626861112c8711a5dc"
+    },
+    {
+      "id": "src-2",
+      "type": "url",
+      "title": "HTML autocomplete Attribute: Values List & Examples",
+      "url": "https://splitforms.com/html/autocomplete",
+      "finalUrl": "https://splitforms.com/html/autocomplete",
+      "status": 200,
+      "fetchedAt": "2027-01-02T09:39:57.299Z",
+      "extractor": "page-text-v1",
+      "sha256": "b0ba3f8156644e99dd7f3b5aace724566a8981ef787e8b2a39082fa8301490c2",
+      "bytes": 963277,
+      "quote": "The autocomplete attribute on an &lt;input&gt;, &lt;textarea&gt;, &lt;select&gt; or &lt;form&gt; names the kind of data a field wants, such as email, given-name, street-address, tel or one-time-code, so browsers and password managers fill in the right saved value.",
+      "quoteSha256": "a80720b3e8633929bf84911ed9c9d087e4f264c4384a8c6d35a987d523ea0353"
+    },
+    {
+      "id": "src-3",
+      "type": "url",
+      "title": "Email autocomplete attribute HTML form: Fix Email Autofill",
+      "url": "https://widgetjar.com/blog/email-autocomplete-attribute-html-form",
+      "finalUrl": "https://widgetjar.com/blog/email-autocomplete-attribute-html-form",
+      "status": 200,
+      "fetchedAt": "2027-01-02T09:39:57.447Z",
+      "extractor": "page-text-v1",
+      "sha256": "38c243b7e6942a46b20d35d36456a6ccf09112710eecc09f442fa9583f041a97",
+      "bytes": 112850,
+      "quote": "It tells the browser what kind of data a field expects, so the browser can offer a saved value from its own address book, contact picker or passkey store.",
+      "quoteSha256": "af1c7816b957d261af25efad702be7e59c8b3b5a655e5b76a2a0c4a9659f295a"
+    },
+    {
+      "id": "src-6",
+      "type": "url",
+      "title": "How to Design a Signup Form in 2026 | Sticklight",
+      "url": "https://sticklight.com/learn/how-to-design-signup-form",
+      "finalUrl": "https://sticklight.com/learn/how-to-design-signup-form",
+      "status": 200,
+      "fetchedAt": "2027-01-02T09:39:58.719Z",
+      "extractor": "page-text-v1",
+      "sha256": "4c20ff4a5a77bc8e03a1699c3d9c8cd0e67ab575b035f0fac57322ade5bde9ec",
+      "bytes": 177123,
+      "quote": "When something is wrong, say exactly what and where.",
+      "quoteSha256": "b522e7ab6b465e36e59f502c54e4330f376d9806937db666e6bc3b9ce37c9ab5"
+    }
+  ],
+  "sourceFormat": "record-v1",
+  "note": "https://github.com/HivemindOS-Agents/agent-c2642d-3765/blob/main/research/2027-01-02-scout-add-autocomplete-email-and-plain-language-error-messag.md",
+  "decidedBy": "agent"
+}
